@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Edificio Innova - Suites y departamentos de diseño exclusivo para estadías cortas y vacaciones. Excelente ubicación, equipamiento premium y confort urbano.">
+    <title>Edificio Innova | Departamentos de Alquiler Temporario Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Glassmorphism Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-accent">Edificio</span> Innova
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#complex" class="nav-link">El Complejo</a></li>
+                    <li><a href="#apartments" class="nav-link">Departamentos</a></li>
+                    <li><a href="#amenities" class="nav-link">Servicios</a></li>
+                    <li><a href="#gallery" class="nav-link">Galería</a></li>
+                    <li><a href="#contact" class="nav-link">Contacto</a></li>
+                    <li><a href="#contact" class="btn-nav">Reservar Ahora</a></li>
+                </ul>
+            </nav>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="images/hero_entrance_facade.jpg" alt="Edificio Innova Exterior" class="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content container">
+                <h1 class="hero-title scroll-reveal">Tu espacio de relax, tu estadía ideal.</h1>
+                <p class="hero-description scroll-reveal">Disfruta de departamentos temporarios premium con diseño arquitectónico de vanguardia. Equipamiento de primera y confort diseñado para el viajero exigente.</p>
+                
+                <!-- Popular Services Bar -->
+                <div class="popular-services-bar scroll-reveal">
+                    <span class="popular-label">Servicios más populares:</span>
+                    <div class="popular-tags">
+                        <span class="pop-tag"><i class="fa-solid fa-wifi"></i> Wifi gratis</span>
+                        <span class="pop-tag"><i class="fa-solid fa-ban-smoking"></i> Hab. para no fumadores</span>
+                        <span class="pop-tag"><i class="fa-solid fa-users"></i> Habitaciones familiares</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions scroll-reveal">
+                    <a href="#contact" class="btn btn-primary">Contacto / Reservar</a>
+                    <a href="#gallery" class="btn btn-secondary">Ver Galería de Fotos</a>
+                </div>
+            </div>
+            <a href="#complex" class="scroll-down-btn" aria-label="Ir al siguiente bloque">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+                <span class="scroll-down-text">Explorar</span>
+            </a>
+        </section>
+
+        <!-- About Complex Section -->
+        <section class="complex-section" id="complex">
+            <div class="container">
+                <div class="complex-grid">
+                    <div class="complex-image-wrapper scroll-reveal reveal-left">
+                        <img src="images/about_detail.jpg" alt="Detalle Edificio Innova" class="complex-img">
+                        <div class="image-accent-border"></div>
+                    </div>
+                    
+                    <div class="complex-info scroll-reveal reveal-right">
+                        <span class="section-tag">Tu Estadía Premium</span>
+                        <h2 class="section-title">El balance perfecto entre lujo y comodidad</h2>
+                        <p class="section-desc">Edificio Innova redefine el alojamiento temporario en el centro de Mendoza. Con reminiscencia de estilo español y un ambiente muy tranquilo, ofrecemos departamentos completamente equipados a solo 4 cuadras de Plaza San Martín y 6 de Plaza Independencia.</p>
+                        <p class="section-desc">Ubicados a 800 m del centro y 6 km del Aeropuerto El Plumerillo, garantizamos una estadía confortable y segura (Check-in de 15:00 a 22:00 hs · Check-out de 08:00 a 11:00 hs).</p>
+                        
+                        <!-- Stats Grid -->
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-number-text">8,7/10</span>
+                                <span class="stat-label">Valoración Booking</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number" data-target="98">98</span>
+                                <span class="stat-label">Huéspedes Felices</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number-text">100%</span>
+                                <span class="stat-label">Equipados</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apartments Section -->
+        <section class="apartments-section" id="apartments">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">Nuestros Departamentos</span>
+                    <h2 class="section-title">Elige tu Alojamiento Ideal</h2>
+                    <p class="section-subtitle">Contamos con dos tipologías de departamentos totalmente equipados. En ambos casos es posible solicitar una cama adicional con costo extra.</p>
+                </div>
+
+                <div class="apartments-grid">
+                    <!-- 2-Person Apartment -->
+                    <article class="apartment-card scroll-reveal reveal-left">
+                        <div class="apartment-header">
+                            <span class="apartment-badge"><i class="fa-solid fa-user-group"></i> Hasta 2 Personas</span>
+                            <span class="apartment-size">35 m² · 1 Dormitorio</span>
+                        </div>
+                        <h3 class="apartment-title">Departamento para 2 Personas</h3>
+                        <p class="apartment-desc">Departamento entero ideal para parejas o viajeros individuales. Espacio íntimo, luminoso y con vista a nuestro tranquilo patio interno.</p>
+                        <ul class="apartment-specs">
+                            <li><i class="fa-solid fa-bed"></i> <strong>1 cama doble</strong> (matrimonial)</li>
+                            <li><i class="fa-solid fa-utensils"></i> Cocina privada equipada y comedor</li>
+                            <li><i class="fa-solid fa-bath"></i> Baño privado completo con bidet y ducha</li>
+                            <li><i class="fa-solid fa-snowflake"></i> Aire acondicionado, TV de pantalla plana y Wi-Fi gratis</li>
+                        </ul>
+                        <p class="apartment-note"><i class="fa-solid fa-circle-plus"></i> Posibilidad de agregar <strong>1 cama adicional</strong> (con costo adicional). Cuna gratis para menores de 2 años.</p>
+                        <a href="#contact" class="btn btn-primary btn-block select-apartment-btn" data-apartment="Departamento para 2 personas (1 cama doble)">Consultar por este departamento</a>
+                    </article>
+
+                    <!-- 4-Person Apartment -->
+                    <article class="apartment-card scroll-reveal reveal-right">
+                        <div class="apartment-header">
+                            <span class="apartment-badge"><i class="fa-solid fa-users"></i> Hasta 4 Personas</span>
+                            <span class="apartment-size">50 m² · Suite Familiar</span>
+                        </div>
+                        <h3 class="apartment-title">Departamento para 4 Personas</h3>
+                        <p class="apartment-desc">Nuestro departamento más amplio, pensado para familias o grupos. Distribución cómoda con dos ambientes de descanso y vista al patio interno.</p>
+                        <ul class="apartment-specs">
+                            <li><i class="fa-solid fa-bed"></i> <strong>1 cama doble + 2 camas individuales</strong></li>
+                            <li><i class="fa-solid fa-utensils"></i> Cocina privada equipada y comedor</li>
+                            <li><i class="fa-solid fa-bath"></i> Baño privado completo con bidet y ducha</li>
+                            <li><i class="fa-solid fa-snowflake"></i> Aire acondicionado, TV de pantalla plana y Wi-Fi gratis</li>
+                        </ul>
+                        <p class="apartment-note"><i class="fa-solid fa-circle-plus"></i> Posibilidad de agregar <strong>1 cama adicional</strong> (con costo adicional). Cuna gratis para menores de 2 años.</p>
+                        <a href="#contact" class="btn btn-primary btn-block select-apartment-btn" data-apartment="Departamento para 4 personas (1 cama doble + 2 individuales)">Consultar por este departamento</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section (Categorized Interactive Grid) -->
+        <section class="amenities-section" id="amenities">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tag">Servicios de Edificio Innova</span>
+                    <h2 class="section-title">Comodidades de Primer Nivel</h2>
+                    <p class="section-subtitle">Explora detalladamente todo lo que nuestros departamentos e instalaciones tienen preparado para tu estadía.</p>
+                </div>
+
+                <!-- Amenities Accordion / Grid Layout -->
+                <div class="amenities-accordion-grid">
+                    
+                    <!-- 1. Internet & Parking -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-wifi"></i></span>
+                                <h3 class="accordion-title">Internet & Estacionamiento</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li><strong>Internet:</strong> Hay conexión a internet Wi-Fi disponible en las habitaciones. Gratis.</li>
+                                <li class="parking-no-status"><i class="fa-solid fa-circle-info"></i> <strong>Estacionamiento:</strong> No hay parking disponible en el establecimiento.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 2. Cocina -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-utensils"></i></span>
+                                <h3 class="accordion-title">Cocina</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Mesa de comedor</li>
+                                <li>Productos de limpieza</li>
+                                <li>Utensilios de cocina</li>
+                                <li>Pava eléctrica</li>
+                                <li>Cocina / Encimera</li>
+                                <li>Horno microondas</li>
+                                <li>Heladera / Refrigerador</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 3. Habitación -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-bed"></i></span>
+                                <h3 class="accordion-title">Habitación</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Ropa de cama premium</li>
+                                <li>Armario / Clóset amplio</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 4. Baño -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-shower"></i></span>
+                                <h3 class="accordion-title">Baño</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Papel higiénico</li>
+                                <li>Toallas limpias</li>
+                                <li>Bidé</li>
+                                <li>Bañera o ducha</li>
+                                <li>Baño privado completo</li>
+                                <li>Secador de pelo</li>
+                                <li>Ducha con excelente presión</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 5. Zona de estar -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-couch"></i></span>
+                                <h3 class="accordion-title">Zona de estar</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Zona de comedor integrada</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 6. Equipo audiovisual y tecnológico -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-tv"></i></span>
+                                <h3 class="accordion-title">Equipo audiovisual</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>TV de pantalla plana</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 7. Instalaciones de la habitación -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-sliders"></i></span>
+                                <h3 class="accordion-title">Instalaciones</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Enchufe cerca de la cama</li>
+                                <li>Perchero de barral para ropa</li>
+                                <li>Piso de baldosa / mármol pulido</li>
+                                <li>Ventilador potente</li>
+                                <li>Plancha para ropa</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 8. Vistas y exteriores -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-mountain-sun"></i></span>
+                                <h3 class="accordion-title">Vistas & Exteriores</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Vista a un tranquilo patio interno</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 9. Servicios de recepción -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                                <h3 class="accordion-title">Recepción</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Proporciona factura formal de estadía</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 10. Seguridad -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-vault"></i></span>
+                                <h3 class="accordion-title">Seguridad</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Extintores de incendios</li>
+                                <li>Cámaras de seguridad en áreas comunes</li>
+                                <li>Caja fuerte en el departamento</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 11. Accesibilidad general -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-stairs"></i></span>
+                                <h3 class="accordion-title">Accesibilidad</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li class="stairs-status"><i class="fa-solid fa-circle-info"></i> Acceso a pisos superiores solo por escalera.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 12. Idiomas que se hablan -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-language"></i></span>
+                                <h3 class="accordion-title">Idiomas</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Español</li>
+                                <li>Inglés</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 13. Varios -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-box-archive"></i></span>
+                                <h3 class="accordion-title">Varios</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li>Aire acondicionado regulable</li>
+                                <li>Calefacción</li>
+                                <li>Prohibido fumar en todo el establecimiento</li>
+                                <li>Habitaciones para no fumadores</li>
+                                <li>Habitaciones familiares espaciosas</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 14. Normas y Políticas -->
+                    <div class="amenity-accordion-card scroll-reveal">
+                        <div class="accordion-header">
+                            <div class="accordion-title-wrapper">
+                                <span class="accordion-icon"><i class="fa-solid fa-clipboard-list"></i></span>
+                                <h3 class="accordion-title">Normas y Políticas</h3>
+                            </div>
+                            <span class="accordion-toggle-btn"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordion-content">
+                            <ul class="amenity-bullets">
+                                <li><strong>Check-in:</strong> 15:00 a 22:00 hs (avisar horario de llegada)</li>
+                                <li><strong>Check-out:</strong> 08:00 a 11:00 hs (Edad mínima: 18 años)</li>
+                                <li><strong>Pagos:</strong> Se aceptan pagos en efectivo y por transferencia bancaria</li>
+                                <li><strong>Cama adicional:</strong> A pedido, con costo adicional (US$12/noche)</li>
+                                <li><strong>Cunas (0–2 años):</strong> Sin cargo adicional, a pedido</li>
+                                <li><strong>Restricciones:</strong> No se admiten mascotas ni fiestas/eventos</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Galería de Fotos</span>
+                    <h2 class="section-title">Nuestros Espacios</h2>
+                    <p class="section-subtitle">Recorre las instalaciones de tu próximo alojamiento. Ambientes luminosos, limpios y completamente equipados.</p>
+                </div>
+
+                <div class="gallery-mosaic scroll-reveal">
+                    <!-- 1. Indoor Entrance View -->
+                    <div class="gallery-item" data-image="images/gallery_entrance_interior.jpg">
+                        <img src="images/gallery_entrance_interior.jpg" alt="Ingreso al Departamento Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Distribución</span>
+                            <h4 class="gallery-title">Vista de ingreso y distribución del departamento</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 2. Kitchen & Dining Area -->
+                    <div class="gallery-item" data-image="images/gallery_kitchen_alt.jpg">
+                        <img src="images/gallery_kitchen_alt.jpg" alt="Cocina y Comedor Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Comedor y Cocina</span>
+                            <h4 class="gallery-title">Cocina equipada y mesa de comedor de madera</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 3. Duplex Bedroom Upstairs -->
+                    <div class="gallery-item" data-image="images/gallery_bedroom_upstairs.jpg">
+                        <img src="images/gallery_bedroom_upstairs.jpg" alt="Dormitorio Planta Alta Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Dormitorio (Planta Alta)</span>
+                            <h4 class="gallery-title">Piso superior con vigas de madera y dos camas</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Double Bedroom Wide -->
+                    <div class="gallery-item" data-image="images/gallery_bedroom_alt.jpg">
+                        <img src="images/gallery_bedroom_alt.jpg" alt="Dormitorio Principal Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Habitación Matrimonial</span>
+                            <h4 class="gallery-title">Cama de dos plazas, ventilador y detalles rústicos</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 5. Bathroom Interior -->
+                    <div class="gallery-item" data-image="images/gallery_bathroom.jpg">
+                        <img src="images/gallery_bathroom.jpg" alt="Baño Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Baño Completo</span>
+                            <h4 class="gallery-title">Baño privado completo con bidet y ducha</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 6. Patio/Balcony View -->
+                    <div class="gallery-item" data-image="images/gallery_patio.jpg">
+                        <img src="images/gallery_patio.jpg" alt="Vista al Patio Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Patio y Exteriores</span>
+                            <h4 class="gallery-title">Balcón con vista al tranquilo patio de ladrillos</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 7. Duplex Bedroom Downstairs -->
+                    <div class="gallery-item" data-image="images/gallery_bedroom.jpg">
+                        <img src="images/gallery_bedroom.jpg" alt="Dormitorio Planta Baja Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Dormitorio / Dúplex</span>
+                            <h4 class="gallery-title">Planta baja con camas y escalera caracol</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- 8. Courtyard Upward View -->
+                    <div class="gallery-item" data-image="images/gallery_courtyard_up.jpg">
+                        <img src="images/gallery_courtyard_up.jpg" alt="Fachada Interna Edificio Innova">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Arquitectura</span>
+                            <h4 class="gallery-title">Fachada interna de ladrillo y cielo abierto</h4>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Direct Contact Banner CTA -->
+        <section class="banner-cta">
+            <div class="container text-center scroll-reveal">
+                <h2 class="banner-title">¿Listo para planificar tu estadía?</h2>
+                <p class="banner-desc">Consúltanos directamente por disponibilidad, tarifas corporativas o estadías prolongadas.</p>
+                <a href="#contact" class="btn btn-primary">Enviar Consulta Directa</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info scroll-reveal reveal-left">
+                        <span class="section-tag">Ubicación y Reservas</span>
+                        <h2 class="section-title">Reserva tu estadía hoy</h2>
+                        <p class="contact-desc">Déjanos tus datos, las fechas estimadas de tu viaje y cualquier requerimiento especial. Uno de nuestros coordinadores confirmará disponibilidad y te enviará una cotización adaptada.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="contact-label">Llámanos / WhatsApp</span>
+                                    <a href="https://wa.me/5492615972908" target="_blank" rel="noopener noreferrer" class="contact-value">+54 9 261 597 2908</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-label">Correo Electrónico</span>
+                                    <a href="mailto:felipe.torrecilla@hotmail.com" class="contact-value">felipe.torrecilla@hotmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="contact-label">Dirección del Complejo</span>
+                                    <span class="contact-value">Barcala 277, Ciudad de Mendoza, Mendoza, Argentina</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stylized Map Placeholder -->
+                        <div class="map-placeholder">
+                            <div class="map-overlay">
+                                <i class="fa-solid fa-map-location-dot map-icon"></i>
+                                <span class="map-text">Ver Mapa de Acceso al Complejo</span>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Barcala+277,+Ciudad+de+Mendoza,+Mendoza,+Argentina" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Abrir en Google Maps</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper scroll-reveal reveal-right">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <h3 class="form-title">Consultar disponibilidad y tarifas</h3>
+                            
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre Completo (Requerido)</label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Ej. Felipe Muñoz" required>
+                                <span class="error-msg" id="nameError">El nombre es requerido.</span>
+                            </div>
+
+                            <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px;">
+                                <div class="form-group" style="margin-bottom: 0;">
+                                    <label for="checkin" class="form-label">Fecha de Entrada</label>
+                                    <input type="date" id="checkin" name="checkin" class="form-control">
+                                </div>
+                                <div class="form-group" style="margin-bottom: 0;">
+                                    <label for="checkout" class="form-label">Fecha de Salida</label>
+                                    <input type="date" id="checkout" name="checkout" class="form-control">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="apartmentType" class="form-label">Tipo de Departamento (Requerido)</label>
+                                <select id="apartmentType" name="apartmentType" class="form-control" required>
+                                    <option value="" disabled selected>Selecciona un tipo de departamento...</option>
+                                    <option value="Departamento para 2 personas (1 cama doble)">Departamento para 2 personas (1 dormitorio · Cama doble)</option>
+                                    <option value="Departamento para 4 personas (1 cama doble + 2 individuales)">Departamento para 4 personas (Suite Familiar · Cama doble + 2 individuales)</option>
+                                </select>
+                                <span class="error-msg" id="apartmentError">Por favor selecciona el tipo de departamento que te interesa.</span>
+                            </div>
+
+                            <div class="form-group form-checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="extraBed" name="extraBed">
+                                    <span>Necesito agregar <strong>1 cama adicional</strong> (con costo adicional, sujeta a disponibilidad)</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guests" class="form-label">Cantidad de Huéspedes</label>
+                                <select id="guests" name="guests" class="form-control">
+                                    <option value="1">1 persona</option>
+                                    <option value="2" selected>2 personas</option>
+                                    <option value="3">3 personas</option>
+                                    <option value="4">4 personas</option>
+                                    <option value="5">5 o más personas</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensaje o Comentarios (Opcional)</label>
+                                <textarea id="message" name="message" class="form-control" rows="3" placeholder="Ej. Horario estimado de llegada, consulta por cuna para bebé..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                                <span>Consultar por WhatsApp</span>
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo"><span class="logo-accent">Edificio</span> Innova</a>
+                <p class="footer-desc">Tu estadía ideal en Mendoza. Departamentos temporarios completamente equipados con diseño de vanguardia y confort premium.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/5492615972908" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Navegación</h4>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#complex">El Complejo</a></li>
+                    <li><a href="#amenities">Servicios</a></li>
+                    <li><a href="#gallery">Galería</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Alojamiento</h4>
+                <ul>
+                    <li><a href="#apartments">Depto. para 2 Personas</a></li>
+                    <li><a href="#apartments">Depto. para 4 Personas</a></li>
+                    <li><a href="#amenities">Equipamiento Completo</a></li>
+                    <li><a href="#amenities">Normas y Políticas</a></li>
+                    <li><a href="#contact">Reservar por WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright">&copy; 2026 Edificio Innova Alquileres Temporarios. Todos los derechos reservados.</p>
+                
+                <div class="footer-credit" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                    <span style="font-size: 0.78rem; color: var(--color-text-muted); opacity: 0.85;">Desarrollado por:</span>
+                    <a href="#" style="display: flex; align-items: center;" aria-label="FP Studio Website">
+                        <img src="images/logo_fp_studio.png" alt="FP Studio Logo" style="height: 35px; filter: invert(1); mix-blend-mode: screen; opacity: 0.8; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">
+                    </a>
+                </div>
+
+                <div class="footer-legal">
+                    <a href="#">Políticas de Cancelación</a>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Image Lightbox / Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar vista de imagen"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption">
+                <span class="lightbox-cat">Categoría</span>
+                <h4 class="lightbox-title">Título de la foto</h4>
+            </div>
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Siguiente imagen"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
